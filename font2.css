@@ -1,0 +1,285 @@
+
+    .card,.card1,.card2{
+      width:360px;
+   height: 550px;
+       margin-left: 60px;
+    margin-right: 60px;
+      border-radius:14px;
+      box-shadow: 0 8px 30px rgba(20,40,60,0.06);
+      text-align:center;
+      background-color: ghostwhite;
+      margin-top: 50px;
+    }
+
+    .cloud-wrap,.cloud-wrap1,.cloud-wrap2{
+      display:flex;
+      justify-content:center;
+      margin-bottom:18px;
+ 
+    }
+    .cloud,.cloud1,.cloud2{
+      width:110px;
+      margin-top: 30px;
+      height:110px;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background: radial-gradient(circle at 30% 20%, #4fb0ff, #2f80d6 45%, #1e6ab0 100%);
+      box-shadow: 0 6px 18px rgba(30,80,140,0.15);
+    }
+
+    h2{
+      margin:0 0 22px 0;
+      font-size:25px;
+      font-weight:600;
+      color:#133147;
+    }
+.fa-code,.fa-file-lines,.fa-pen-nib{
+    font-size: 35px;
+    text-align: center;
+    margin-left: 8px;
+    color: rgb(6, 6, 61);
+}
+
+
+
+.pen{
+      display: flex;
+  justify-content: space-between;
+  margin: 20px; 
+flex-wrap: wrap;
+gap: 1px;
+}
+  .card1{
+margin-left:35%;
+position: absolute;
+margin-top: -px;
+  }
+  .card2{
+    margin-left: 115%;
+    position:relative;
+    margin-top: -490px;
+  }
+
+  .fa-house,.fa-face-smile,.fa-truck,.fa-image,.fa-music,.fa-file{
+    font-size: 30px;
+     padding: 10px 20px;
+    border: 2px solid rgb(11, 11, 51);
+    border-radius: 15px;
+border-bottom: 5px solid rgb(2, 2, 26);
+color: rgb(7, 7, 61);
+  }
+.licon{
+ text-align: center;
+}
+.fa-crop-simple,.fa-window-maximize,.fa-globe,.fa-plug,.fa-arrow-right-to-bracket,.fa-icons,.fa-cloudflare,.fa-fantasy-flight-games,.fa-text-height,.fa-figma,
+.fa-canadian-maple-leaf,.fa-wand-magic-sparkles,.fa-flutter,.fa-heart,.awesome-stroke,.fa-square-font-awesome-stroke{
+    font-size: 20px;
+    margin-top: 15px;
+    margin-left:-1%;
+    justify-content: center;
+    color: rgb(4, 173, 185);
+    margin-bottom: 20px;
+ 
+}
+.fa-plug{
+  margin-top: 15px;
+  margin-left: 15px;
+  margin-right: 40px;
+}
+.fa-plug,.fa-icons,.fa-figma{
+  margin-right: 110px;
+}
+.fa-text-height{
+  margin-right: 70px;
+}
+.fa-globe{
+  margin-right: 80px;
+}
+.fa-arrow-right-to-bracket{
+    margin-top: 15px;
+  margin-left: 1px;
+  margin-right: 150px;
+}
+.fa-cloud-arrow-up{
+  margin-right: 80px;
+}
+.fa-cloudflare{
+  margin-right: 80px;
+}
+.fa-fantasy-flight-games{
+  margin-right: 50px;
+}
+.link,.link1,.link2{
+  margin-left: 15px;
+  font-size: 13px;
+  color: rgb(12, 184, 252);
+margin-bottom: -10px;
+   text-align: center;
+    justify-content: center;
+  border-bottom: 2px dotted skyblue;
+text-decoration: none;
+}
+.fa-canadian-maple-leaf,.fa-flutter,.fa-heart,.awesome-stroke,.fa-square-font-awesome-stroke{
+  margin-right: 86px;
+}
+.fa-flutter{
+  margin-right: 110px;
+}
+
+.fa-wand-magic-sparkles{
+  margin-right: 105px;
+}
+
+.link:hover{
+  color: rgb(158, 202, 219);
+}
+.link1:hover{
+  color: rgb(54, 54, 161);
+}
+.link2:hover{
+  color: rgb(65, 122, 65);
+}
+.fa-globe,.fa-heart{
+  font-size: 20px;
+    margin-top: 15px;
+    margin-left:-1%;
+    justify-content: center;
+    color: rgb(4, 173, 185);
+    margin-bottom: 20px;
+ 
+}
+
+.divk{
+margin-bottom: 50px!important;
+margin-top: 110px !important;
+position: relative;
+bottom: 50px !important;
+}
+
+.divm{
+   display: flex;
+  justify-content: space-between;
+  margin: 20px; 
+  margin-left: 80px;
+  margin-right: 80px;
+flex-wrap: wrap;
+gap: 10px;
+
+}
+.divlst1,.divlst2,.divlst3{
+      width:360px;
+   height: 230px;
+      border-radius:14px;
+      box-shadow: 0 8px 30px rgba(20,40,60,0.06);
+      text-align:center;
+      background-color: rgb(207, 207, 209);
+      margin-top: 50px;
+    
+    h4{
+  color: rgb(6, 6, 59);
+  text-align: start;
+  margin-left: 25px;
+  margin-top: 20px;
+}
+    p{
+        color: rgb(6, 6, 59);
+  text-align: start;
+  margin-left: 25px;
+    }
+    
+    }
+
+.fa-hand-holding-heart,.fa-rocket,.fa-shield-halved{
+  font-size: 55px;
+  margin-top: 30px;
+  color: rgb(2, 2, 37);
+}
+
+
+.git{
+margin-top: 50px !important;
+margin-bottom: 50px !important;
+bottom: 80px !important;
+position: relative;
+}
+.git,.hub:hover{
+  color: rgb(6, 108, 148)
+}
+.fa-github{
+font-size: 30px;
+margin-top: 60px;
+  color: rgb(3, 3, 46);
+  margin-left: 268px;
+}
+
+.hub{
+  color: rgb(2, 2, 43);
+  border-bottom: 2px dotted rgb(5, 5, 61);
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-left: 15px;
+  margin-bottom: 50px !important;
+  bottom: 50px !important;
+}
+.fa-github:hover{
+  color: rgb(23, 110, 145);
+}
+.page4{
+  background-color: rgb(1, 1, 20);
+  margin-top: 50px;
+  width: 150%;
+  margin-left: -80px;
+  margin-right: -100px;
+}
+.end1{
+  
+  height: 40vh;
+  width: 170%;
+  margin-top: 100px;
+  padding: 0%;
+
+ 
+  h5{
+
+    text-align: center !important;
+    color: orangered;
+    letter-spacing: 3px;
+    margin-right:40%;
+    word-spacing: 5px;
+    margin-top: -50px;
+    margin-bottom: 60px;
+    
+  }
+}
+.end2{
+    display: flex;
+  justify-content: space-between;
+flex-wrap: wrap;
+float: left;
+gap: 88px;
+text-align: center;
+
+}
+.fa-docker,.fa-renren,.fa-r-project,.fa-empire,.fa-skyatlas{
+  color: ghostwhite;
+  font-size: 100px;
+  text-align: center;
+      
+}
+.fa-skyatlas:hover,.fa-docker:hover,.fa-renren:hover,.fa-r-project:hover,.fa-empire:hover{
+  color: skyblue;
+}
+
+
+
+.fa-docker{
+margin-left: 230px;
+}
+.divhh-h5{
+  margin-top: 5px !important;
+  position:absolute;
+  margin-bottom: 5px;
+  
+}
